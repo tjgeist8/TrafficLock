@@ -1,0 +1,12 @@
+[System Prompt]: Imagine you are an expert in graph analysis. Below we provide the inputs, outputs and adjacency list of a graph. What is the set of maximum Nodes? Just give the maximum node names.
+
+[User Prompt]: Name: c17
+Inputs: ['I1', 'I2', 'I3', 'I6', 'I7']
+Outputs: ['O22', 'O23']
+Adj. List -
+N10: ['I1', 'I3']
+N11: ['I3', 'I6']
+N16: ['I2', 'N11']
+N19: ['N11', 'I7']
+O22: ['N10', 'N16']
+O23: ['N16', 'N19']

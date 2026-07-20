@@ -1,0 +1,36 @@
+=== Session started at Fri Jul 17 09:35:44 EDT 2026 ===
+
+Current directory:
+/home/tj26s/research/GeistSS
+
+Listing files:
+total 28K
+drwxr-xr-x  4 tj26s tj26s 4.0K Jul 17 09:35 .
+drwxr-xr-x  6 tj26s tj26s 4.0K Jul 16 15:14 ..
+drwxr-xr-x 13 tj26s tj26s 4.0K Jul 16 15:22 ISCAS85
+drwxr-xr-x  2 tj26s tj26s 4.0K Jul 17 09:35 c17
+-rw-r--r--  1 tj26s tj26s 7.2K Jul 16 15:15 geist_ss.py
+-rw-r--r--  1 tj26s tj26s 2.0K Jul 17 09:09 run_geist.sh
+
+Current user:
+tj26s
+
+Using benchmark: ISCAS85/c17/c17.v (module: c17)
+Output directory: c17
+
+Name: c17
+Inputs: ['I1', 'I2', 'I3', 'I6', 'I7']
+Outputs: ['O22', 'O23']
+Adj. List -
+N10: ['I1', 'I3']
+N11: ['I3', 'I6']
+N16: ['I2', 'N11']
+N19: ['N11', 'I7']
+O22: ['N10', 'N16']
+O23: ['N16', 'N19']
+
+[saved to c17/c17_al.txt]
+
+Adjacency list saved to: c17/c17_al.txt
+=== Session finished at Fri Jul 17 09:35:44 EDT 2026 ===
+[H[2J[3J
